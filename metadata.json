@@ -1,0 +1,6 @@
+{
+  "name": "Tilt Up!",
+  "description": "A vibrant, mobile-first charades party game inspired by Heads Up! Hold your phone to your forehead, tilt to score or pass, and play solo or in two teams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
